@@ -1,12 +1,12 @@
 @font-face {
     font-family: 'Press Start 2P';
-    src: url('/SITE/PressStart2P-Regular.ttf') format('truetype');
+    src: url('PressStart2P-Regular.ttf') format('truetype');
 
 }
 
 @font-face {
     font-family: 'determinationmonoweb-webfont';
-    src: url('/SITE/determinationmonoweb-webfont.ttf') format('truetype');
+    src: url('determinationmonoweb-webfont.ttf') format('truetype');
 }
 
 .introducao {
