@@ -5,7 +5,7 @@ function mudaImagem(nova) {
     flowey.src = nova
 
 } setInterval(() => {
-    mudaImagem('/SITE/IMAGENS/floweyp.png')
+    mudaImagem('../IMAGENS/floweyp.png')
 }, 15500); // esses segundos aq é só um teste 
 
 
@@ -14,7 +14,7 @@ function mudaImagem(nova) {
     flowey.src = nova
 
 } setInterval(() => {
-    mudaImagem('/SITE/IMAGENS/Flowey_battle_winking.webp')
+    mudaImagem('../IMAGENS/Flowey_battle_winking.webp')
 }, 23000); // esses segundos aq é só um teste 
 
 
@@ -29,26 +29,26 @@ setInterval(() => {
 }, 4500);
 
 setTimeout(() => {
-    mudas('/SITE/IMAGENS/Flowey_battle_winking.webp');
+    mudas('../IMAGENS/Flowey_battle_winking.webp');
 
     setTimeout(() => {
-        mudas('/SITE/IMAGENS/Flowey_battle_talk1.gif');
+        mudas('../IMAGENS/Flowey_battle_talk1.gif');
 
         setTimeout(() => {
-            mudas('/SITE/IMAGENS/floweyp.png')
+            mudas('/../IMAGENS/floweyp.png')
 
             setTimeout(() => {
-                mudas('/SITE/IMAGENS/Flowey_battle_talk1.gif');
+                mudas('../IMAGENS/Flowey_battle_talk1.gif');
 
                 setTimeout(() => {
-                    mudas('/SITE/IMAGENS/floweyp.png');
+                    mudas('../IMAGENS/floweyp.png');
 
                     setTimeout(() => {
-                        mudas('/SITE/IMAGENS/Flowey_battle_talk1.gif');
+                        mudas('../IMAGENS/Flowey_battle_talk1.gif');
 
                         setTimeout(() => {
                             setInterval(() => {
-                                mudas('/SITE/IMAGENS/Flowey_battle_laugh.webp');
+                                mudas('../IMAGENS/Flowey_battle_laugh.webp');
                             }, 500);
                         }, 3000)
                     }, 1500)
